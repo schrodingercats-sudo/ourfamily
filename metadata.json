@@ -1,0 +1,5 @@
+{
+  "name": "Scroll Expansion Hero",
+  "description": "A scroll-controlled hero section component that expands media from a small thumbnail to full screen, featuring smooth animations and touch support.",
+  "requestFramePermissions": []
+}
